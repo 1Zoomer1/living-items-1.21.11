@@ -1,7 +1,7 @@
 package com.example.livingitems;
 
 import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.item.v1.ItemTooltipCallback;
+import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 
