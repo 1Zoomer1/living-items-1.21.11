@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "livingitems",
+  "version": "${version}",
+  "name": "Живые предметы",
+  "description": "Предметы приобретают характер и собственную историю в зависимости от того, как вы ими пользуетесь.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.livingitems.LivingItemsMod"],
+    "client": ["com.example.livingitems.LivingItemsClient"]
+  },
+  "mixins": ["livingitems.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
